@@ -1,0 +1,23 @@
+# Node / npm
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Next.js
+.next/
+out/
+
+# Strapi
+backend/.tmp/
+backend/build/
+backend/.cache/
+
+# OS
+Thumbs.db
+Desktop.ini

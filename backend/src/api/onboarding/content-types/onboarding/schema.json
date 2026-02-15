@@ -1,0 +1,27 @@
+{
+  "kind": "singleType",
+  "collectionName": "onboardings",
+  "info": {
+    "singularName": "onboarding",
+    "pluralName": "onboardings",
+    "displayName": "Onboarding"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "intro": {
+      "type": "text"
+    },
+    "steps": {
+      "type": "richtext"
+    },
+    "checklist": {
+      "type": "json"
+    }
+  }
+}
